@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ro">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MP4 Stream</title>
+<style>
+  body { margin: 0; background: #101721; color: #eef4fa; font: 16px system-ui; }
+  main { width: min(94%, 900px); margin: 7vh auto; }
+  h1 { font-size: 24px; }
+  video { width: 100%; background: black; border-radius: 12px; }
+  a { color: #66e4bf; }
+</style>
+<main>
+  <h1>MP4 Stream</h1>
+  <video controls playsinline preload="metadata" src="/api/video"></video>
+  <p><a href="/api/video">Deschide fluxul video</a></p>
+</main>
+</html>
